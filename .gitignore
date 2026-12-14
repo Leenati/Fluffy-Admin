@@ -1,4 +1,5 @@
 /node_modules
+.env
 package-lock.json
 package.json
 commands/utility/info.js
@@ -9,8 +10,6 @@ commands/moderation/mute.js
 commands/moderation/kick.js
 commands/moderation/unmute.js
 commands/moderation/unban.js
-commands/utility/seen.js
-commands/utility/seen.js
 commands/utility/uptime.js
 commands/moderation/warn.js
 events/ready.js
@@ -21,10 +20,15 @@ commands/usermoderation/unlink.js
 commands/usermoderation/license.js
 commands/usermoderation/cracked.js
 commands/moderation/unwarn.js
-commands/moderation/punishments.js
 commands/admin/op.js
 commands/admin/maintenance.js
 commands/admin/group.js
 commands/admin/deop.js
 config.json
-events/punishmentsHandler.js
+api/.env
+web/.env
+api/node_modules
+web/node_modules
+web/dist
+website/node_modules
+website/dist

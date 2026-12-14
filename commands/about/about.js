@@ -1,5 +1,5 @@
 const { EmbedBuilder, SlashCommandBuilder, MessageFlags } = require('discord.js');
-const { embedColor, ownerId, botVersion } = require('../../config.json');
+const { embedColor, ownerId, botVersion } = require('../../config');
 
 module.exports = {
     data: new SlashCommandBuilder()
@@ -57,7 +57,7 @@ module.exports = {
         }
 
         const about = new EmbedBuilder()
-            .setTitle('🧩 Информация о боте и разработчике')
+            .setTitle('🧩 Основная информация о боте')
             .setColor(embedColor)
             .addFields(
                 { name: 'Разработчик', value: `${ownerUser.username}`, inline: true },

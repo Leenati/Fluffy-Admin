@@ -1,5 +1,5 @@
 const { EmbedBuilder, SlashCommandBuilder, ChannelType } = require('discord.js');
-const { embedColor, ownerId } = require('../../config.json')
+const { embedColor, ownerId } = require('../../config')
 
 module.exports = {
     data: new SlashCommandBuilder()
